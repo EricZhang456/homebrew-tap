@@ -5,6 +5,14 @@ class Unrar < Formula
   sha256 "d4221a218c58be33154e0aba4249b6f5eb022e9f72fa7ba3d61906f63be8c970"
   license "UnRAR"
 
+  bottle do
+    root_url "https://ghcr.io/v2/ericzhang456/tap"
+    manifest_sha256 "2d9a06df16add6baf93ddaa29ef29d822f92504fffef906582eb6ccdd3969e10"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "3977128a96863bd8b34134cbe2113164200b84911746a47c89380d0f5fabd596"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "82b5f0f669f8c7592cfe8d97a7f36a765aded0fd53259ddc9a4a5213a7a6cdb8"
+    sha256 cellar: :any,                 x86_64_linux:      "d894b812fb3f1599e29db65782d8f6b6236580382b000018e689794aeb45b975"
+  end
+
   depends_on "coreutils" => :build
   conflicts_with cask: "rar", because: "rar also ships with unrar"
 
