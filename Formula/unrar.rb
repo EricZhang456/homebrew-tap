@@ -1,18 +1,9 @@
 class Unrar < Formula
   desc "Unarchiver for .rar files"
   homepage "https://www.rarlab.com/rar_add.htm"
-  url "https://www.rarlab.com/rar/unrarsrc-7.3.1.tar.gz"
-  sha256 "634900842a3737d9cc15bbcc71d4c74cc713437e0bca296a573424fe5f2660ab"
+  url "https://www.rarlab.com/rar/unrarsrc-7.3.3.tar.gz"
+  sha256 "d4221a218c58be33154e0aba4249b6f5eb022e9f72fa7ba3d61906f63be8c970"
   license "UnRAR"
-
-  revision 1
-
-  bottle do
-    root_url "https://ghcr.io/v2/ericzhang456/tap"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "fe0056f74aee42ef329add57b7cea9d868fd20f3d62f5694245a6413375e26bb"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "d2af69e730fec3461fd719fe13c9b7c553150df5c0c98cdc16ccf3e06c3bf63a"
-    sha256 cellar: :any,                 x86_64_linux:      "b384fb95d0fab4dd195034af2999388ade3fba27af91efbedacc5bea9abd2199"
-  end
 
   depends_on "coreutils" => :build
   conflicts_with cask: "rar", because: "rar also ships with unrar"
